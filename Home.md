@@ -15,9 +15,9 @@ Reading this wiki is pretty simple. Here is an example:
 >#### Adds a passenger to a ride #
 >`POST /api/rides/:id/passengers`
 >
->**id** - the id of the ride to add the passenger to
+>**id :** the id of the ride to add the passenger to
 >
->##### body #
+>**body :**
 >```javascript
 >{
 >    passenger_id: ObjectId
