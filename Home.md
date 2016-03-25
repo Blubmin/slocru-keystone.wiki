@@ -1,0 +1,1 @@
+This is written as an guide to the Slo Cru server API endpoints.
