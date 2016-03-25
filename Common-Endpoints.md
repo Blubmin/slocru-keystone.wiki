@@ -1,1 +1,5 @@
-# Common Endpoints #
+### GET ###
+
+`GET /api/:model/`
+
+
