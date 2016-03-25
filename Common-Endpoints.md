@@ -4,7 +4,7 @@ For (almost) each model in the database there is a corresponding api endpoint fo
 
 `GET /api/:models/`
 
-_**returns :**_ array of the objects in question
+_**returns :**_ array of all documents for the specified model
 
 ***
 
