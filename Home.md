@@ -24,6 +24,9 @@ Reading this wiki is pretty simple. Here is an example:
 >}
 >```
 
+The url format will specify the type of HTTP request (e.g. POST) and the url that would follow the base url. So if you are running on your local machine, the url might look something like `http://localhost:8000/api/rides/htyur7uth837/passengers`
+
+Any path parameters (e.g. :id) will be described below the url call.
 The :id part of the url path is described below the url.
 
-Body represents the request data that must be sent with the url. This can be in json format, x-www-form-urlencoded, or just regular form data,
+Body represents the request data that must be sent with the url. This can be in json format, x-www-form-urlencoded, or just regular form data.
