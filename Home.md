@@ -1,5 +1,25 @@
 This is written as an guide to the Slo Cru server API endpoints.
 
-#### How to Use ###
+#### How to Use ####
 
-To access the endpoints 
+The standard url format for the api endpoints will be `http://slokeystoneurl/api/:models`.
+
+`models` - the database model you are trying to access, but pluralized
+
+***
+
+#### How to Read ####
+
+Reading this wiki is pretty simple. Here is an example:
+
+##### Adds a passenger to a ride #####
+`POST /api/rides/:id/passengers`
+
+id - the id of the ride to add the passenger to
+
+REQUEST BODY
+```javascript
+{
+    passenger_id: ObjectId
+}
+```
