@@ -23,6 +23,8 @@ Reading this wiki is pretty simple. Here is an example:
 >    passenger_id: ObjectId
 >}
 >```
+>
+>_**returns :**_ the ride object with the updated passengers list
 
 The url format will specify the type of HTTP request (e.g. POST) and the url that would follow the base url. So if you are running on your local machine, the url might look something like `http://localhost:8000/api/rides/htyur7uth837/passengers`
 
