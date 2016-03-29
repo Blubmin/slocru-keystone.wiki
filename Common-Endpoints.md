@@ -14,6 +14,8 @@ _**returns :**_ array of all documents for the specified model
 
 **id :** id of the document to retrieve
 
+_**returns :**_ a single document for the specified model
+
 ***
 
 #### Adds a new document to the database #
@@ -21,6 +23,8 @@ _**returns :**_ array of all documents for the specified model
 `POST /api/:models`
 
 **body :** see the specific model's structure, minus the _id field
+
+_**returns :**_ the created document including the generated _id field.
 
 ***
 
@@ -31,6 +35,8 @@ _**returns :**_ array of all documents for the specified model
 **id :** id of the document to update
 
 **body :** see the specific model's structure, minus the _id field. All fields are optional.
+
+_**returns :**_ the updated document
 
 ***
 
@@ -48,6 +54,8 @@ _**returns :**_ array of all documents for the specified model
 
 **body :** query data, based on the model 
 
+_**returns :**_ an array of the filtered documents
+
 ***
 
 #### Filters results from a basic find all query #
@@ -63,6 +71,8 @@ _**returns :**_ array of all documents for the specified model
 }
 ```
 
+_**returns :**_ an array of the filtered documents
+
 ***
 
 #### Gets the options for a database enum #
@@ -70,3 +80,11 @@ _**returns :**_ array of all documents for the specified model
 `GET /api/:models/enumValues/:key`
 
 **key :** the field name to get the enum values for
+
+_**returns :**_ an array of the enum values which can have the following format:
+``` javascript
+{ // If the value is a number (ie ordinal for the enum) then a label will exist with the string value
+    value: String OR Number,
+    [label: String]
+}
+```
