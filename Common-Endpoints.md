@@ -83,7 +83,9 @@ _**returns :**_ an array of the filtered documents
 
 _**returns :**_ an array of the enum values which can have the following format:
 ``` javascript
-{ // If the value is a number (ie ordinal for the enum) then a label will exist with the string value
+{ 
+// If the value is a number (ie ordinal for the enum) 
+// then a label will exist with the string value
     value: String OR Number,
     [label: String]
 }
