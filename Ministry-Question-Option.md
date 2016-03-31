@@ -12,6 +12,6 @@
 
 `GET /api/minsitryquestionoptions/`
 
-`POST /api/ministryquestionoptions`
+`POST /api/ministryquestionoptions/`
 
 from [[Common Endpoints|Common-Endpoints]]
