@@ -35,7 +35,11 @@
 
 ### Endpoints #
 
+#### Common endpoints #
+
 [[Common Endpoints|Common-Endpoints]]
+
+---
 
 #### Get a user based on their phone number #
 
