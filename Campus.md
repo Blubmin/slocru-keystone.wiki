@@ -2,7 +2,7 @@
 
 ```javascript
 {
-        slug: String autokey from name 
+    slug: String autokey from name 
 	name: { type: String, required: true },
 	location: { type: Types.Location, initial: true, required: true, defaults: { country: 'USA' } },
 	url: { type: Types.Url },
