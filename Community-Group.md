@@ -39,11 +39,11 @@ _**returns :**_ an array of [[Users|User]] who are the leaders
 
 ---
 
-#### Gets the parent ministry for a community group #
+#### Gets the ministry for a community group #
 
 `GET /api/communitygroups/:id/parentMinistry`
 
 **id :** the community group id
 
-_**returns :**_ the parent [[Ministry|Ministry]]
+_**returns :**_ the [[Ministry|Ministry]]
 
