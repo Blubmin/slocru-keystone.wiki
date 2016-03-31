@@ -1,4 +1,4 @@
-*** Model *
+### Model #
 ``` javascript
 {
     name: { type: String, initial: true, required: true },
@@ -9,6 +9,6 @@
 }
 ```
 
-*** Endpoints *
+### Endpoints #
 
-[Common Endpoints](/Common-Endpoints)
+[[Common Endpoints|Common-Endpoints]]
