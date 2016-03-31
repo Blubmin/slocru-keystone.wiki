@@ -14,3 +14,11 @@
 #### Common endpoints
 
 [[Common Endpoints|Common-Endpoints]]
+
+#### Gets all ministries linked to a campus #
+
+`GET /api/campuses/:id/ministries`
+
+**id :** the id of the campus
+
+_**returns :**_ an array of ministry objects
