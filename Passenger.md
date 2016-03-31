@@ -1,4 +1,5 @@
 ### Model #
+
 ``` javascript
 {
     name: { type: String, initial: true, required: true },
@@ -10,5 +11,7 @@
 ```
 
 ### Endpoints #
+
+#### Common endpoints #
 
 [[Common Endpoints|Common-Endpoints]]
