@@ -23,4 +23,4 @@
 
 **id :** the id of the campus
 
-_**returns :**_ an array of ministry objects
+_**returns :**_ an array of [[Ministries|Ministry]]
