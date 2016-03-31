@@ -15,6 +15,8 @@
 
 [[Common Endpoints|Common-Endpoints]]
 
+---
+
 #### Gets all ministries linked to a campus #
 
 `GET /api/campuses/:id/ministries`
