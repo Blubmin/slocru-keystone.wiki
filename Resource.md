@@ -17,5 +17,5 @@
 
 [[Common Endpoints|Common-Endpoints]]
 
-#######NOTE: In order to retrieve leader resources, the LeaderAPIKey retrieved from the [[Auth Endpoints|Auth-Endpoints]] must be send in the url #
+#######NOTE: In order to retrieve leader resources, the LeaderAPIKey retrieved from the [[Auth Endpoints|Auth-Endpoints]] must be sent in the url #
 e.g. `GET /api/resources?LeaderAPIKey=samplekey`
