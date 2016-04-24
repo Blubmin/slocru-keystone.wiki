@@ -11,8 +11,8 @@
     leaders: [{
         _id: { type: String, required: true },
         name: { type: Types.Name, required: true, index: true },
-	email: { type: Types.Email, required: true, initial: true, index: true },
-	phone: { type: String, initial: true, index: true }
+        email: { type: Types.Email, required: true, initial: true, index: true },
+        phone: { type: String, initial: true, index: true }
     }]
 }
 ```
