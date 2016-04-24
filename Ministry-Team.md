@@ -8,7 +8,12 @@
 	image: { type: Types.CloudinaryImage },
     teamImage: {type: Types.CloudinaryImage },
 	parentMinistry: { type: Types.Relationship, ref: 'Ministry', required: true, initial: true },
-    leaders: { type: Types.Relationship, ref: 'User', many: true }
+    leaders: [{
+        _id: { type: String, required: true },
+        name: { type: Types.Name, required: true, index: true },
+	email: { type: Types.Email, required: true, initial: true, index: true },
+	phone: { type: String, initial: true, index: true }
+    }]
 }
 ```
 
