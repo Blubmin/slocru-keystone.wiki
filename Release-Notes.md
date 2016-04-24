@@ -1,8 +1,7 @@
-## Release Notes #
-
 Current Release: 1.0.0
 
 ###### Note: Staging area for new updates #
+```
 ### 1.1.0 #
 
 #### Features #
@@ -12,5 +11,6 @@ Current Release: 1.0.0
 #### Bug Fixes #
 
 #### Known Bugs #
+```
 
 ### 1.0.0 #
