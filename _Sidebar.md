@@ -1,8 +1,8 @@
 **[[Home|Home]]**  
-[[Release Notes|Release-Notes]]  
+[[Release Notes|Release-Notes]]
 
 ---  
-[[Common Endpoints|Common-Endpoints]]  
+[[Common Endpoints|Common-Endpoints]]
 
 ---  
 [[Campus]]  
