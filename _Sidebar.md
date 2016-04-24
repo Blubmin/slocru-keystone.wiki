@@ -1,4 +1,4 @@
-[[Home|Home]]
+**[[Home|Home]]**
 
 [[Release Notes|Release-Notes]]
 
