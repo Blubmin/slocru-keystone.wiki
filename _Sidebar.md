@@ -17,4 +17,5 @@
 [[Passenger]]  
 [[Resource]]  
 [[Ride]]  
+[[Summer Mission|Summer-Mission]]
 [[User]]
