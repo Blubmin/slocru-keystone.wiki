@@ -5,7 +5,7 @@ Current Release: 1.0.0
 
 #### Features #
 1. Ministry team now inlines minimal leader data
-2. Ministry team has new /:id/leaders endpoint
+2. Ministry team has new `/:id/leaders` endpoint
 
 #### Bug Fixes #
 
