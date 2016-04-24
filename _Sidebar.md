@@ -1,5 +1,6 @@
 **[[Home|Home]]**  
 [[Release Notes|Release-Notes]]
+[[Installation Guide|Installation-Guide]]
 
 ---  
 [[Common Endpoints|Common-Endpoints]]
