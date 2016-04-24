@@ -1,4 +1,4 @@
-**[[Home|Home]]**![](https://cdn2.iconfinder.com/data/icons/crystalproject/Open-Office-Icons/stock_home-16.png)  
+![](https://cdn1.iconfinder.com/data/icons/material-core/20/home-16.png) **[[Home|Home]]**  
 [[Release Notes|Release-Notes]]  
 
 ---  
