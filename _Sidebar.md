@@ -1,5 +1,5 @@
 **[[Home|Home]]**  
-[[Release Notes|Release-Notes]]
+[[Release Notes|Release-Notes]]  
 [[Installation Guide|Installation-Guide]]
 
 ---  
