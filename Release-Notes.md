@@ -1,6 +1,6 @@
 Current Release: 1.0.0
 
-###### Note: Staging area for new updates #
+###### Note: Staging area for 1.1.0 updates #
 ### 1.1.0 #
 
 #### Features #
