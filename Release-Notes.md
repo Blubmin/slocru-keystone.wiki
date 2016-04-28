@@ -9,7 +9,7 @@ Current Release: 1.0.0
 
 #### Bug Fixes #
 
-1. `/api/users/phone/:number` was returning null on old accounts
+1. `/api/users/phone/:number` was returning null on old accounts  
     a. Update script for existing docs in the user collection to switch phone numbers to strings
 
 #### Known Bugs #
