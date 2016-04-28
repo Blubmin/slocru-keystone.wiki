@@ -46,7 +46,10 @@
 
 ---
 
-#### Removes a passenger from a ride #
+#### Drops a passenger from a ride #
 
 `DELETE /api/rides/:id/passengers/:passenger_id`
 
+**id:** the id of the ride
+
+**passenger_id:** the id of the passenger to drop
