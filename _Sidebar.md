@@ -4,7 +4,8 @@
 [[Dotenv Configuration|Dotenv-Configuration]]
 
 ---  
-[[Common Endpoints|Common-Endpoints]]
+[[Common Endpoints|Common-Endpoints]]  
+[[Authentication]]
 
 ---  
 [[Campus]]  
