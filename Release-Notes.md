@@ -1,19 +1,30 @@
 Current Release: 1.0.0
 
 ###### Note: Staging area for 1.1.0 updates #
+```
 ### 1.1.0 #
 
 #### Features #
 1. Ministry team now inlines minimal leader data
 2. Ministry team has new `/:id/leaders` endpoint
+3. Merged the current server with SloCru's production version which included the following major changes:
+    * `properties.ini` is no longer accepted as a form for configuration settings, instead the [[dotenv|Dotenv-Configuraiton]] should be used
+    * Cloudinary images are no longer used to represent image data. Instead the type S3File now represents all images. Look at the newly updated models to see the new format.
 
 #### Bug Fixes #
 
 1. `/api/users/phone/:number` was returning null on old accounts  
     * Update script for existing docs in the user collection to switch phone numbers to strings
+2. Pushing notifications manually to the everyone was breaking
+    * Button was connected to the old endpoint, has since been corrected
+    * Mongoose can't cast just anything to an ObjectId. Null strings, for example will break. Instead I pass in a bogus query when nothing has been specified.
 
 #### Known Bugs #
+
+```
 
 ---
 
 ### 1.0.0 #
+
+Base functionality
