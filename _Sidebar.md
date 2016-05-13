@@ -1,6 +1,7 @@
 **[[Home|Home]]**  
 [[Release Notes|Release-Notes]]  
 [[Installation Guide|Installation-Guide]]
+[[Dotenv Configuration|Dotenv-Configuration]]
 
 ---  
 [[Common Endpoints|Common-Endpoints]]
