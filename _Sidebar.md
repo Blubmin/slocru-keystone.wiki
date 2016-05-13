@@ -5,7 +5,7 @@
 
 ---  
 [[Common Endpoints|Common-Endpoints]]  
-[[Authentication]]
+[[Auth Endpoints|Autho-Endpoints]]
 
 ---  
 [[Campus]]  
