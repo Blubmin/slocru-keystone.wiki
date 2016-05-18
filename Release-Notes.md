@@ -18,6 +18,8 @@ Current Release: 1.0.0
 2. Pushing notifications manually to the everyone was breaking
     * Button was connected to the old endpoint, has since been corrected
     * Mongoose can't cast just anything to an ObjectId. Null strings, for example will break. Instead I pass in a bogus query when nothing has been specified.
+3. Connection page wasn't showing the list of ministries per campus
+    * Updated the connections.js view route which was accessing the old model structures
 
 #### Known Bugs #
 
