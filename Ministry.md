@@ -46,3 +46,24 @@ _**returns :**_ an array of [[Ministry Teams|Ministry-Team]]
 **id :** the ministry id
 
 _**returns :**_ the [[Campus|Campus]]
+
+---
+
+#### Gets the community groups for a ministry #
+###### NOTE: Only send in required questions #
+
+`POST /api/ministries/:id/communitygroups`
+
+**id :** the ministry id
+
+**body: **
+``` javascript
+{ // NOTE: Only send in required questions
+    answers: [{
+        question: String // the question's id that you're answering
+        value: String // the answer to the question
+    }]
+}
+```
+
+_**returns :**_ an array of the valid [[Community Groups|Community-Group]]
