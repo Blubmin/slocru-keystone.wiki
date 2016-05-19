@@ -54,7 +54,7 @@ _**returns :**_ the [[Campus|Campus]]
 
 `POST /api/ministries/:id/communitygroups`
 
-**id :** the ministry id
+**id :** the ministry id  
 
 **body: **
 
