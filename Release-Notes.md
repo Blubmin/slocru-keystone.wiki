@@ -24,7 +24,7 @@ Current Release: 1.1.0
 1. Ministry team now inlines minimal leader data
 2. Ministry team has new `/:id/leaders` endpoint
 3. Merged the current server with SloCru's production version which included the following major changes:
-    * `properties.ini` is no longer accepted as a form for configuration settings, instead the [[dotenv|Dotenv-Configuraiton]] should be used
+    * `properties.ini` is no longer accepted as a form for configuration settings, instead the [[dotenv|Dotenv-Configuration]] should be used
     * Cloudinary images are no longer used to represent image data. Instead the type S3File now represents all images. Look at the newly updated models to see the new format.
 4. There is now an endpoint for updating a gcmId across the whole server
 5. Ministry has a new `/:id/communitygroups` endpoint
