@@ -22,6 +22,9 @@ Current Release: 1.0.0
     * Mongoose can't cast just anything to an ObjectId. Null strings, for example will break. Instead I pass in a bogus query when nothing has been specified.
 3. Connection page wasn't showing the list of ministries per campus
     * Updated the connections.js view route which was accessing the old model structures
+4. Sending a push notification to ministry team leaders wasn't formatting the name of the new member correctly.
+    * Accesses the data of name correctly (by name.first and name.last)
+    * Updated the notification sending to use the new module
 
 #### Known Bugs #
 
