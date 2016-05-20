@@ -3,7 +3,7 @@ Current Release: 1.1.0
 ###### Note: Staging area for 1.2.0 updates #
 
 ```
-### 1.2.0 #
+### Version 1.2.0 #
 
 #### Features #
 
@@ -18,7 +18,7 @@ Current Release: 1.1.0
 
 ---
 
-### 1.1.0 #
+### Version 1.1.0 #
 
 #### Features #
 1. Ministry team now inlines minimal leader data
@@ -43,6 +43,6 @@ Current Release: 1.1.0
 
 ---
 
-### 1.0.0 #
+### Version 1.0.0 #
 
 Base functionality
