@@ -60,7 +60,7 @@ _**returns :**_ the [[Campus|Campus]]
 ``` javascript
 { // NOTE: Only send in required questions
     answers: [{
-        question: String // the question's id that you're answering
+        question: String, // the question's id that you're answering
         value: String // the answer to the question
     }]
 }
