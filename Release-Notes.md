@@ -8,6 +8,7 @@ Current Release: 1.1.0
 #### Features #
 1. User phone number validation has taken on a stricter tone. All phone numbers must be 10 digits and should not contain anything other than numeric digits.
     * `/api/users/phone/:number`
+2. Community groups now store a meeting time as well as a day of the week
 
 #### Bug Fixes #
 1. Sending a push notification to ministry team leaders wasn't formatting the name of the new member correctly.
