@@ -5,7 +5,7 @@
     slug: String autokey from name,
 	name: { type: String, required: true, initial: true },
     description: { type: String, initial: true },
-	meetingTime: { label: 'Meeting Time (Ignore Date)',type: Date, initial: true},
+	meetingTime: { type: Date, label: 'Meeting Time (Ignore Date)', initial: true},
     dayOfWeek: { type: Types.Select, initial: true, options: 'Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday'},
     leaders: { type: Types.Relationship, ref: 'User', many: true },
 	parentMinistry: { type: Types.Relationship, ref: 'Ministry', initial: true }
