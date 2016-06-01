@@ -52,7 +52,7 @@ _**returns :**_ an array of [[Notifications|Notification]]
 
 **gcm_id:** the user's gcmId that you want to check for
 
--**returns :**_ 
+_**returns :**_ 
 ``` javascript
 { 
     value: Number // 1 for driver, 2 for passenger, 0 if not currently ridesharing
