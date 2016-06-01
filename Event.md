@@ -46,7 +46,7 @@ _**returns :**_ an array of [[Notifications|Notification]]
 
 #### Determines if a gcm_id is already tied to a ride for a particular event #
 
-`GET /api/events/:id/gcm_id`
+`GET /api/events/:id/:gcm_id`
 
 **id :** the event id
 
