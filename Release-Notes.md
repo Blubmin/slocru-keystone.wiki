@@ -18,7 +18,9 @@ Current Release: 1.1.0
 2. Notification payload for rides was different from manual notifications
     * Updated notifications for rides to be sent with new payload
 3. Endpoint `GET /api/events/:id/:gcm_id` would crash the server.
-    * Rewritten. 
+    * Rewritten.
+4. Notifications weren't sending on certain endpoints
+    * turns out you can send to an array of token with the "to" parameter, so I just iterate through the array of tokens 
 
 #### Known Bugs #
 
