@@ -17,6 +17,8 @@ Current Release: 1.1.0
     * Updated the notification sending to use the new module
 2. Notification payload for rides was different from manual notifications
     * Updated notifications for rides to be sent with new payload
+3. Endpoint 'GET /api/events/:id/:gcm_id` would crash the server.
+    * Rewritten. 
 
 #### Known Bugs #
 
