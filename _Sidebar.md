@@ -4,10 +4,12 @@
 [[Dotenv Configuration|Dotenv-Configuration]]
 
 ---  
+[[Push Notifications|Push-Notifications]]
+
+---  
 [[Common Endpoints|Common-Endpoints]]  
 [[Auth Endpoints|Auth-Endpoints]]  
-[[GCM Endpoints|GCM-Endpoints]]  
-[[Push Notifications|Push-Notifications]]
+[[GCM Endpoints|GCM-Endpoints]]
 
 ---  
 [[Campus]]  
