@@ -21,6 +21,8 @@ Current Release: 1.1.0
     * Rewritten.
 4. Notifications weren't sending on certain endpoints
     * turns out you can send to an array of token with the "to" parameter, so I just iterate through the array of tokens 
+5. So it turns out that the notification payload needed some more work. At least for android devices, notifications were inconsistent.
+    * Had to drastically change the payload structure for notifications.
 
 #### Known Bugs #
 
