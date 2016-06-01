@@ -1,8 +1,17 @@
-Current Release: 1.1.0
+Current Release: 1.2.0
 
-###### Note: Staging area for 1.2.0 updates #
+###### Note: Staging area for 1.3.0 updates #
 
 ```
+### Version 1.3.0 #
+
+#### Features #
+
+#### Bug Fixes #
+
+#### Known Bugs #
+```
+
 ### Version 1.2.0 #
 
 #### Features #
@@ -27,7 +36,6 @@ Current Release: 1.1.0
 
 #### Known Bugs #
 
-```
 
 ---
 
