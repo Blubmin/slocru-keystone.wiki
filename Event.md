@@ -42,3 +42,19 @@ _**returns :**_ an array of [[Ministries|Ministry]]
 
 _**returns :**_ an array of [[Notifications|Notification]]
 
+---
+
+#### Determines if a gcm_id is already tied to a ride for a particular event #
+
+`GET /api/events/:id/gcm_id`
+
+**id :** the event id
+
+**gcm_id:** the user's gcmId that you want to check for
+
+-**returns :**_ 
+``` javascript
+{ 
+    value: Number // 1 for driver, 2 for passenger, 0 if not currently ridesharing
+}
+```
