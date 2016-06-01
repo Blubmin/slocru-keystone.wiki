@@ -9,7 +9,8 @@ Current Release: 1.1.0
 1. User phone number validation has taken on a stricter tone. All phone numbers must be 10 digits and should not contain anything other than numeric digits.
     * `/api/users/phone/:number`
 2. Community groups now store a meeting time as well as a day of the week
-3. Community Groups and Ministry Teams now inline user data on the `GET` endpoints as well as `ministry/communitygroups`
+3. Community groups and Ministry Teams now inline user data on the `GET` endpoints as well as `ministry/communitygroups`
+4. Community groups not has its own e/api/communitygroups/:id/join` endpoint similar to the ministry team one
 
 #### Bug Fixes #
 1. Sending a push notification to ministry team leaders wasn't formatting the name of the new member correctly.
