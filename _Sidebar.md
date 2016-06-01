@@ -6,7 +6,7 @@
 ---  
 [[Common Endpoints|Common-Endpoints]]  
 [[Auth Endpoints|Auth-Endpoints]]  
-[[GCM Endpoints|GCM-Endpoints]]
+[[GCM Endpoints|GCM-Endpoints]]  
 [[Push Notifications|Push-Notifications]]
 
 ---  
