@@ -9,11 +9,14 @@ Current Release: 1.1.0
 1. User phone number validation has taken on a stricter tone. All phone numbers must be 10 digits and should not contain anything other than numeric digits.
     * `/api/users/phone/:number`
 2. Community groups now store a meeting time as well as a day of the week
+3. Community Groups and Ministry Teams now inline user data on the `GET` endpoints
 
 #### Bug Fixes #
 1. Sending a push notification to ministry team leaders wasn't formatting the name of the new member correctly.
     * Accesses the data of name correctly (by name.first and name.last)
     * Updated the notification sending to use the new module
+2. Notification payload for rides was different from manual notifications
+    * Updated notifications for rides to be sent with new payload
 
 #### Known Bugs #
 
